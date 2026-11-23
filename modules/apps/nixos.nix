@@ -48,6 +48,7 @@ in
     "maccjhjfjhgeacbaenlgghpfnlbgjnep" # clickable google maps
     "bcjindcccaagfpapjjmafapmmgkkhgoa" # jsonformatter
     "blaaajhemilngeeffpbfkdjjoefldkok" # leechblock NG
+    "mmlmfjhmonkocbjadbfplnigmagldckm" # Playwright
     "hddnkoipeenegfoeaoibdmnaalmgkpip" # toby
     "ddkjiahejlhfcafbddmgiahcphecmpfh" # ublock origin lite
   ];
