@@ -45,7 +45,6 @@ in
   programs.chromium.enable = true;
   programs.chromium.extensions = [
     "aeblfdkhhhdcdjpifhhbdiojplfjncoa" # 1password
-    "maccjhjfjhgeacbaenlgghpfnlbgjnep" # clickable google maps
     "bcjindcccaagfpapjjmafapmmgkkhgoa" # jsonformatter
     "blaaajhemilngeeffpbfkdjjoefldkok" # leechblock NG
     "mmlmfjhmonkocbjadbfplnigmagldckm" # Playwright
